@@ -1,0 +1,1 @@
+![HASHED](../hashed-banner.png)
