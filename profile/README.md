@@ -1,1 +1,1 @@
-![HASHED](../hashed-banner.png)
+![HASHED](../hashed-banner.svg)
